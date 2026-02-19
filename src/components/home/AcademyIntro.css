@@ -1,0 +1,252 @@
+.hero {
+  overflow-x: hidden;
+  padding: 130px 0 0 63px !important;
+  box-sizing: border-box !important;
+}
+
+.intro {
+  width: 95%;
+  height: 100vh;
+  background-color: #e799031a;
+  margin-top: 55px;
+  padding: 45px 13px 30px 24px;
+  border-radius: 20px;
+}
+
+.intro_title {
+  font-weight: 400;
+  font-size: 66px;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: #504e49;
+}
+
+.academy_description {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0;
+  margin-top: 32px;
+  color: #767171;
+}
+
+.workflow {
+  width: 275px;
+  border-radius: 5px;
+  margin-top: 32px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.room {
+  margin-top: 55px;
+  width: 95%;
+  border-radius: 5px;
+  height: 100vh;
+}
+
+.academy_this {
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0;
+  margin-top: 69px;
+}
+
+.definitions_row {
+  margin-top: 63px;
+  row-gap: 59px !important;
+  padding-left: 33px;
+}
+
+.definitions_col:nth-child(2),
+.definitions_col:nth-child(4) {
+  padding-left: 24px !important;
+}
+
+.definitions_col {
+  padding-left: 0;
+  width: 48%;
+}
+
+.definition {
+  background-color: #d9d9d94d;
+  width: 95%;
+  min-height: 269px;
+  padding-top: 23px;
+  padding-left: 37px;
+  border-radius: 15px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  border: none;
+  cursor: pointer;
+}
+
+.definition:hover {
+  box-shadow: 0 20px 15px 0 rgba(0, 0, 0, 0.1);
+}
+
+.circle {
+  width: 73px;
+  height: 73px;
+  background-color: #0e962c;
+  border-radius: 50%;
+}
+
+.definition_text {
+  margin-top: 30px;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: #767171;
+}
+
+@media (min-width: 768px) and (max-width: 991.9px) {
+  .hero {
+    padding: 50px 7px 10px 6px !important;
+  }
+
+  .intro {
+    width: 95%;
+    height: auto !important;
+    padding: 10px 10px 20px 25px !important;
+    padding-bottom: 11px;
+    border-radius: 10px;
+    padding-right: 10px !important;
+  }
+
+  .intro_title {
+    font-size: 30px;
+  }
+
+  .academy_description {
+    font-size: 12px;
+  }
+
+  .workflow {
+    width: 50%;
+    margin-top: 15px !important;
+  }
+
+  .room {
+    width: 95%;
+    height: auto !important;
+  }
+
+  .academy_this {
+    font-size: 34px;
+    margin-top: 39px;
+  }
+
+  .definitions_row {
+    margin-top: 33px;
+    row-gap: 29px !important;
+    padding-left: 18px !important;
+  }
+
+  .definitions_col {
+    padding-left: 20px;
+  }
+
+  .definitions_col:nth-child(2),
+  .definitions_col:nth-child(4) {
+    padding-left: 0px !important;
+  }
+
+  .definition {
+    width: 99% !important;
+    padding-top: 13px;
+    border-radius: 10px;
+    min-height: auto;
+    padding-bottom: 13px;
+  }
+
+  .circle {
+    width: 43px;
+    height: 43px;
+  }
+
+  .definition_text {
+    font-size: 22px;
+    margin-top: 10px;
+    padding-left: -10px !important;
+  }
+}
+
+@media (max-width: 767.9px) {
+  .hero {
+    padding: 40px 0 10px 30px !important;
+  }
+
+  .padding_right {
+    padding-right: 0px !important;
+  }
+
+  .intro {
+    width: 90%;
+    height: auto !important;
+    padding: 20px 0 30px 20px !important;
+    border-radius: 10px;
+  }
+
+  .intro_title {
+    font-size: 44px;
+  }
+
+  .academy_description {
+    font-size: 13px;
+  }
+
+  .workflow {
+    width: 70% !important;
+    margin-top: 20px !important;
+  }
+
+  .padding_left {
+    padding-left: 12px !important;
+  }
+
+  .room {
+    margin-top: 20px !important;
+    width: 92%;
+    height: auto;
+  }
+
+  .academy_this {
+    font-size: 34px;
+    margin-top: 19px;
+  }
+
+  .definitions_row {
+    margin-top: 10px;
+    padding-left: 0;
+    row-gap: 19px !important;
+  }
+
+  .definitions_col {
+    width: 95% !important;
+  }
+
+  .definitions_col:nth-child(2),
+  .definitions_col:nth-child(4) {
+    padding-left: 0 !important;
+  }
+
+  .definition {
+    width: 100%;
+    border-radius: 5px;
+    min-height: auto !important;
+    padding-top: 10px;
+  }
+
+  .circle {
+    width: 33px;
+    height: 33px;
+  }
+
+  .definition_text {
+    margin-top: 5px;
+    font-size: 16px;
+    margin-left: -10px;
+  }
+}

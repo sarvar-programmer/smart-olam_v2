@@ -1,0 +1,242 @@
+@font-face {
+  font-family: JejuGothic;
+  src: url("../../assets/fonts/jejugothic-regular.woff");
+}
+
+.signup-page {
+  padding-top: 17px !important;
+  font-family: JejuGothic !important;
+  padding-bottom: 10px;
+}
+
+.form {
+  margin-top: 95px;
+  border-radius: 15px;
+  background-color: #fff;
+}
+
+.registr_title {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0;
+  margin-bottom: 0;
+}
+
+/* INPUT STYLING */
+.inputs {
+  margin-top: 15px !important;
+  position: relative;
+}
+
+.inputs input {
+  padding: 8px 0;
+  border: none;
+  border-radius: 0 !important;
+  border-bottom: 2px solid #8f8f8f; /* boshlang‘ich kulrang border */
+  box-sizing: border-box;
+  width: 100%;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0;
+  box-shadow: none !important;
+  transition: border-color 0.3s ease;
+}
+
+.password_eye {
+  right: 10px;
+  transform: translateY(-180%);
+  cursor: pointer;
+}
+
+/* Parol va tasdiq ikonalar pozitsiyasi */
+.inputs.position-relative span {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.password_eye {
+  font-size: 20px;
+}
+
+/* Checkbox */
+.form-check-input {
+  border: 1px solid black;
+  margin-top: -1px;
+}
+
+.oferta {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.term {
+  color: #22ee4f;
+}
+
+/* Button */
+.registr_btn {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0;
+  padding: 17px 20px 15px 20px !important;
+  background-color: #22ee4f;
+  border: none;
+}
+
+.registered {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+/* Linklar */
+.access_link {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: #22ee4f;
+}
+
+.access_link:hover {
+  color: var(--bs-success);
+}
+
+/* Tasvir */
+.signup_image {
+  width: 25%;
+  position: fixed;
+  top: 180px !important;
+  right: 150px;
+}
+
+input[type="password"] {
+  font-family: Arial, sans-serif !important;
+}
+
+@media (min-width: 768px) and (max-width: 991.9px) {
+  .first_part {
+    padding-left: 60px !important;
+  }
+
+  .form {
+    margin-top: 55px !important;
+    padding: 20px 20px 10px 20px !important;
+    width: 100% !important;
+  }
+
+  .registr_title {
+    font-size: 20px;
+  }
+
+  .inputs input {
+    font-size: 16px;
+  }
+
+  .form_oferta {
+    margin-bottom: 0 !important;
+  }
+
+  .last {
+    margin-bottom: 15px !important;
+  }
+
+  .password_eye {
+    font-size: 18px;
+  }
+
+  .oferta {
+    font-size: 10px;
+  }
+
+  .registr_btn {
+    font-size: 16px;
+    padding: 12px 15px !important;
+  }
+
+  .registered_div {
+    margin-top: 0 !important;
+  }
+
+  .registered {
+    font-size: 10px;
+    margin-bottom: 5px !important;
+  }
+
+  .access_link {
+    font-size: 16px !important;
+  }
+
+  .signup_image {
+    width: 25%;
+    position: fixed;
+    top: 160px !important;
+    right: 100px;
+  }
+}
+
+@media (max-width: 767.9px) {
+  .form {
+    margin-top: 38px !important;
+    border-radius: 10px;
+    padding-top: 24px !important;
+    padding-bottom: 10px !important;
+  }
+
+  .registr_title {
+    font-size: 18px;
+  }
+
+  .inputs {
+    margin-bottom: 40px !important;
+  }
+
+  .inputs input {
+    font-size: 14px;
+  }
+
+  .password_eye {
+    font-size: 14px;
+  }
+
+  .form_oferta {
+    margin-top: 20px;
+    margin-bottom: 20px !important;
+  }
+
+  .oferta {
+    font-size: 10px;
+  }
+
+  .registr_btn {
+    width: 80% !important;
+    margin-left: 28px;
+    font-size: 14px;
+    padding: 10px !important;
+  }
+
+  .registered {
+    font-size: 10px;
+    margin-bottom: 15px !important;
+  }
+
+  .registered_div {
+    margin-top: 10px !important;
+  }
+
+  .access_link {
+    font-size: 14px;
+  }
+
+  .signup_image {
+    display: none;
+  }
+}

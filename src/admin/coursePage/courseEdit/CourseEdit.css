@@ -1,0 +1,65 @@
+.card-edit {
+    padding: 53px 14px 22px 61px;
+    margin-top: 18px;
+    margin-right: 10px;
+}
+
+.add-img {
+    width: 30%;
+}
+
+.close {
+    right: 34px;
+    top: 20px;
+    font-size: 80px;
+}
+
+
+.edit-col {
+    margin-top: 57px;
+    padding-left: 41px;
+}
+
+.left-edit {
+    width: 95%;
+}
+
+.edit-label {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+.edit-btn {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0;
+    padding: 12px 18px 12px 27px;
+    background-color: #00C417;
+    border: none;
+    margin-bottom: 20px;
+}
+
+.edit-note {
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+.img-card {
+    margin: 0 auto;
+    width: 50%;
+    height: 25vh;
+}
+
+.upload {
+    font-size: 70px;
+    color: #699eee;
+}
+
+.error-info {
+    font-size: 11px;
+}

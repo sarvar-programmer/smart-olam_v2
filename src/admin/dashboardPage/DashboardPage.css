@@ -1,0 +1,82 @@
+body {
+  font-family: "Inter";
+}
+
+.stat-card {
+  width: 90%;
+  margin-top: 49px;
+  padding: 56px 58px 56px 37px;
+  border-radius: 13px;
+}
+
+.icon-div {
+  background-color: #cefefb;
+  width: 48px;
+  height: 48px;
+  border-radius: 5px;
+}
+
+.icon-div {
+  padding: 12px 15px;
+}
+
+.icon-div:nth-child(4) {
+  /*padding: 10px 8px;*/
+}
+
+.icon {
+  font-size: 19px;
+}
+
+.icon1 {
+  color: blue;
+}
+
+.icon2 {
+  color: gray;
+}
+
+.info {
+  margin-left: 22px;
+}
+
+.students-number {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.students {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.new-students {
+  margin-top: 49px;
+  padding: 30px 78px 14px 38px;
+}
+
+.card-info {
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.newstudents-table thead tr td {
+  font-size: 18px;
+}
+
+.newstudents-table tr td {
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.diagram-col {
+  margin-top: 65px;
+}

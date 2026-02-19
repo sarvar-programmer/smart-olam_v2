@@ -1,0 +1,37 @@
+.sidebar_admin {
+  background: linear-gradient(180deg, #1E2A38 0%, #1E2A38 100%);
+  border-right: 1px solid #dee2e6;
+  height: 100vh;
+  position: fixed;
+}
+
+.sidebar_admin .nav-link {
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.sidebar_admin .nav-link:hover {
+  background-color: #007bff;
+  color: white !important;
+  transform: translateX(5px);
+}
+
+.sidebar_admin .nav-link.active {
+  background-color: #007bff;
+  color: white !important;
+  box-shadow: 0 4px 8px rgba(0,123,255,0.3);
+}
+
+.sidebar_custom{
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.logo_admin{
+  width: 50px !important;
+  height: 50px !important;
+  border: 2px solid #1191ed;
+  margin-left: 15px;
+  border-radius: 50%;
+}

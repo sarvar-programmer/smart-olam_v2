@@ -1,0 +1,109 @@
+.left-scroll{
+  padding: 15px;
+  background: #fff;
+}
+
+/* LOGO */
+.logo-section{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.logo{
+  width:45px;
+}
+
+/* BACK */
+.back-row{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  font-size:20px;
+  margin-bottom:18px;
+  margin-left: 1rem;
+  cursor:pointer;
+}
+
+/* TITLE */
+.course-title{
+  font-size:28px;
+  font-weight:600;
+  margin-bottom:20px;
+  margin-left: 1rem;
+  line-height:1.1;
+  cursor: pointer;
+}
+
+/* MODULE BOX */
+.module-box{
+  border-top:1px solid #e9e9e9;
+}
+
+/* CLICK HEADER */
+.module-header{
+  padding:15px 0;
+  font-size:15px;
+  cursor:pointer;
+}
+.module-header .id{
+  font-weight:500;
+}
+
+/* VIDEOS LIST */
+.videos{
+  border-top:1px solid #e9e9e9;
+  padding-top:10px;
+}
+
+.video-item{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 0;
+  border-bottom:1px solid #f1f1f1;
+  font-size:15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.video-item:hover {
+  background: rgba(255,140,0,0.1);
+}
+.active-video {
+  background: rgba(255,140,0,0.35);
+  color: #ff8c00;
+  font-weight: bold;
+  border-radius: 6px;
+}
+.play-icon{
+  color:#fff;
+}
+
+.pt-15{
+  padding-top: 15px;
+}
+
+.video_play{
+  background: rgba(255,140,0,0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-align: center;
+  width: 24px;
+  height: 24px;
+}
+
+
+.header-fixed {
+  position: sticky;
+  top: 0px;
+  z-index: 999;
+  background: #fff;     
+}
+
+.no-scroll{
+  position: sticky;
+  top: 5rem;
+  z-index: 999;
+}

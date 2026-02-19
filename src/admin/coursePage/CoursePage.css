@@ -1,0 +1,65 @@
+.container-course {
+    padding: 18px 25px 0 20px;
+}
+
+.search-course {
+    margin-top: 18px;
+}
+
+.div-search {
+    position: relative;
+}
+
+.fa-icon {
+    position: absolute;
+    top: 26px;
+    left: 18px;
+    transform: translateY(-50%);
+    color: #6c757d;
+    font-size: 16px;
+}
+
+.search-input {
+    padding: 16px 141px 15px 40px;
+    font-size: 15px;
+    background-color: #FDF3F3;
+    font-weight: 300;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+.add-course {
+    margin-top: 34px;
+}
+
+.add-btn {
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0;
+    padding: 8px 15px 7px 14px;
+    margin-bottom: 103px;
+}
+
+
+.table-header  th{
+    background-color: #043EFF;
+    color: white;
+}
+
+.table-custom {
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+}
+
+.table-custom th,
+.table-custom td {
+    border: 1px solid #dee2e6 !important;
+}
+
+/* Faqat pastki border */
+.table-custom tbody tr:not(:last-child) td {
+    border-bottom: 1px solid #dee2e6 !important;
+}

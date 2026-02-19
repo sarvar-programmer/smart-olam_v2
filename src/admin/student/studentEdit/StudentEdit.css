@@ -1,0 +1,82 @@
+.payment-form {
+    padding: 39px 44px 207px 60px ;
+}
+
+.close {
+    font-weight: 800;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+.course-form {
+    width: 95%;
+}
+
+.label {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+.inputs {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+.course-name {
+    color:  #DAA104;
+    padding: 15px 200px;
+}
+
+.date {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+.course-date {
+    padding: 15px 86px 15px 114px ;
+}
+
+.bottom-col {
+    margin-top: 72px;
+    margin-bottom: 50px;
+}
+
+.course-price {
+    padding: 15px 63px 15px 83px;
+}
+
+.course-payment {
+    padding: 17px 27px 17px 43px;
+}
+
+.course-status {
+    padding: 15px 63px 15px 83px;
+}
+
+.save {
+    width: 15%;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0;
+    padding: 12px 18px 12px 27px ;
+    background-color: #00C417;
+    border: none;
+    border-radius: 10px;
+}
+
+.note {
+    margin-top: 102px;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0;
+    color: #FF0000;
+}

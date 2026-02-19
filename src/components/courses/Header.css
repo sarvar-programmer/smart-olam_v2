@@ -1,0 +1,89 @@
+/* Font va Logo */
+@font-face {
+    font-family: JejuGothic;
+    src: url("../../assets/fonts/jejugothic-regular.woff");
+}
+
+.header-custom {
+  font-family: JejuGothic !important;
+  position: fixed;
+  width: 100%;
+  background-color: white;
+  z-index: 999;
+}
+
+.img-c-h {
+    border-radius: 50%;
+    border: 2px solid #1191ED;
+    width: 84px;
+    transition: width 0.3s;
+}
+
+.logo_name {
+    font-size: 40px;
+    color: #504E49;
+    cursor: pointer;
+    transition: font-size 0.3s;
+}
+
+/* Navbar linklar */
+.about-course {
+    color: #767171;
+    font-size: 30px;
+    transition: font-size 0.3s, margin 0.3s;
+}
+
+.access {
+    font-size: 30px;
+    transition: font-size 0.3s;
+}
+
+/* ===== Responsive ===== */
+
+@media (min-width: 0) and (max-width: 475.9px) {
+    .img-c-h { width: 50px; }
+    .logo_name {
+         font-size: 18px;
+         margin-left : 0 !important;
+         }
+    .about-course { font-size: 18px; margin-right: 0 !important; }
+    .access { font-size: 18px; }
+    
+    /* Menu markazlash */
+    .navbar-collapse {
+        text-align: center;
+    }
+
+    .navbar-nav {
+        margin-top: 0.5rem;
+        flex-direction: column !important;
+        gap: 0.5rem;
+    }
+
+    .custom_arrowR{
+        font-size: 18px !important;
+    }
+}
+
+@media (min-width: 476px) and (max-width: 786.9px) {
+    .img-c-h { width: 60px; }
+    .logo_name { font-size: 28px; }
+    .about-course { font-size: 20px; margin-right: 1rem !important; }
+    .access {
+         font-size: 20px; 
+        }
+    .ms-auto{
+        margin-left: 0 !important;
+    }
+}
+
+
+@media (min-width: 787px) and (max-width: 992px) {
+    .img-c-h { width: 70px; }
+    .logo_name { font-size: 32px; }
+    .about-course { font-size: 24px; margin-right: 2rem !important; }
+    .access { font-size: 24px; }
+}
+
+
+

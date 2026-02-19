@@ -1,0 +1,61 @@
+@font-face {
+  font-family: JejuGothic;
+  src: url("../../assets/fonts/jejugothic-regular.woff");
+}
+
+.login_navbar {
+  background: white !important;
+  font-family: JejuGothic !important;
+  padding-bottom: 8px !important;
+  padding-top: 10px !important;
+}
+
+.logos {
+  width: 84px !important;
+  border: 2px solid #1191ed;
+  margin-left: 15px;
+}
+
+.brand_names {
+  color: black !important;
+  font-size: 40px;
+}
+
+@media (min-width: 767.9px) and (max-width: 991.9px) {
+  .cont {
+    margin-left: 0 !important;
+  }
+
+  .navbar-brand {
+    padding: 0 !important;
+  }
+
+  .logos {
+    width: 54px !important;
+    margin-left: 0;
+  }
+  .brand_names {
+    margin-left: 5px !important;
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 767.9px) {
+  .login_navbar {
+    padding: 0 !important;
+  }
+
+  .logos {
+    width: 44px !important;
+    margin-left: 0;
+  }
+
+  .cont {
+    padding-left: 0 !important;
+  }
+
+  .brand_names {
+    font-size: 25px !important;
+    margin-left: 0 !important;
+  }
+}

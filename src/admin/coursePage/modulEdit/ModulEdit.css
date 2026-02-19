@@ -1,0 +1,51 @@
+.container-modul {
+    padding: 0 25px 0 20px;
+}
+.moduledit-topbar-actions {
+    margin-bottom: 20px !important;
+}
+.modul-name:hover {
+    color: #0a66c2;
+}
+
+/* Table font-size faqat matnlar uchun */
+.table-custom td,
+.table-custom th {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0;
+    padding: 20px 10px 15px 20px;
+}
+
+.table-custom th {
+    border: none !important;
+}
+
+.table-custom td:nth-child(8) {
+    font-size: 21px;
+    padding-left: 22px;
+    padding-top: 19px;
+}
+
+.table-custom td:nth-child(9), .table-custom td:nth-child(10) {
+    font-size: 20px;
+    padding: 20px 10px 20px 30px;
+}
+
+.status {
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+/* Yashil */
+.status.active {
+    color: #02DD3C;
+}
+
+/* Sariq */
+.status.pending {
+    color: #f6bf19;
+}

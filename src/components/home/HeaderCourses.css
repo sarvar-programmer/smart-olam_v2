@@ -1,0 +1,63 @@
+@font-face {
+  font-family: JejuGothic;
+  src: url("../../assets/fonts/jejugothic-regular.woff");
+}
+
+.header_courses {
+  background-color: #ffffff;
+  width: 100%;
+  padding-left: 57px;
+  font-family: JejuGothic !important;
+  border-bottom: 1px solid #838383;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.course {
+  padding-top: 22px;
+  cursor: pointer;
+}
+
+.course img {
+  width: 90px;
+  margin-right: 26px;
+}
+
+.course p {
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.course p:first-child {
+  margin-top: 9px;
+  display: inline-block;
+  white-space: nowrap;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.course p:last-child {
+  font-size: 20px;
+}
+
+@media (max-width: 767.9px) {
+  .header_courses {
+    width: 100%;
+    padding-left: 27px;
+  }
+
+  .course img {
+    width: 40px;
+    margin-bottom: 10px;
+  }
+
+  .course p:first-child {
+    margin-bottom: 10px;
+    font-size: 12px;
+  }
+
+  .course p:last-child {
+    font-size: 10px;
+  }
+}

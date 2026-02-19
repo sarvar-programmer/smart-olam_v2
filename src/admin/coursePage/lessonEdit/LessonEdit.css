@@ -1,0 +1,62 @@
+.container-lessons {
+    padding: 0 25px 0 20px;
+}
+
+.table-lesson {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+.table-header-lesson th:first-child  {
+    border-top-left-radius: 10px;
+}
+
+.table-header-lesson th:last-child  {
+    border-top-right-radius: 10px;
+}
+
+.table-header-lesson th {
+    padding-bottom: 11px;
+    padding-left: 20px;
+    background-color: #043EFF;
+    color: #fff;
+    border: none;
+    font-size: 12px;
+}
+
+.table-header-lesson th:nth-child(6) {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.table-lesson td {
+    padding-top: 18px;
+    padding-left: 10px;
+    font-size: 12px;
+}
+
+.table-lesson td:nth-child(2),
+.table-lesson td:nth-child(6),
+.table-lesson td:nth-child(7),
+.table-lesson td:nth-child(8) {
+    text-align: center;
+}
+
+.table-lesson td:nth-child(6) {
+    width: 22px;
+    font-size: 22px;
+    color: #05b834;
+    padding-top: 15px;
+}
+
+.table-lesson td:nth-child(7) {
+    color: #05b834;
+    font-size: 24px;
+    padding-top: 15px;
+}
+
+.table-lesson td:nth-child(8) {
+    font-size: 22px;
+}

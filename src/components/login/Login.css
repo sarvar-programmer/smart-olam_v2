@@ -1,0 +1,275 @@
+@font-face {
+  font-family: JejuGothic;
+  src: url("../../assets/fonts/jejugothic-regular.woff");
+}
+
+.login_container {
+  padding-top: 114px ;
+}
+
+.form_col {
+  padding-left: 80px !important;
+}
+
+.form_div {
+  font-family: JejuGothic !important;
+  width: 100%;
+  border: 1px solid #bcbbbb;
+  padding: 30px 80px 20px 80px !important;
+  border-radius: 15px;
+}
+
+.login_title {
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.login_phone {
+  margin-top: 20px;
+}
+
+.phone_inp {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.phone_inp,
+.password_inp {
+  border-bottom: 2px solid #8f8f8f !important;
+  transition: border-color 0.3s ease;
+  padding-left: 0;
+}
+
+.login_password {
+  margin-top: 32px;
+}
+
+.password_inp {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+input[type="password"] {
+  font-family: Arial, sans-serif !important;
+}
+
+.login_password_eye {
+  font-size: 20px;
+}
+
+/* Input holatlari */
+.phone_inp,
+.password_inp {
+  border-bottom: 2px solid #ccc !important;
+  box-shadow: none !important;
+  transition: 0.3s;
+}
+
+/* Xato holati */
+.error-border {
+  border-bottom: 2px solid #e63946 !important;
+  box-shadow: none !important;
+}
+
+/* To‘g‘ri holat */
+.success-border {
+  border-bottom: 2px solid #22ee4f !important;
+  box-shadow: none !important;
+}
+
+/* Xato yozuvi */
+.text-danger.small {
+  font-size: 10px;
+  margin-top: 4px;
+  width: 80%;
+  margin-left: 80px;
+}
+
+.login_btn {
+  margin-top: 25px;
+  padding: 18px 121px 18px 121px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0;
+  background-color: #22ee4f;
+  border: none;
+}
+
+.recovery {
+  margin-top: 15px;
+  margin-bottom: 37px !important;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.new_user {
+  margin-bottom: 15px !important;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 00;
+}
+
+.signup {
+  font-family: "Times New Roman" !important;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  color: #22ee4f;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.signup:hover {
+  color: var(--bs-success);
+}
+
+.login_img {
+  width: 50%;
+}
+
+@media (min-width: 768px) and (max-width: 991.9px) {
+  .login_container {
+  padding-top: 75px !important;
+}
+
+.form_col {
+  padding-left: 40px !important;
+}
+
+.form_div {
+  padding: 20px 40px 10px 40px !important;
+}
+
+.login_title {
+  font-size: 20px;
+  margin-bottom: 0;
+}
+
+.login_phone {
+  margin-bottom: 0 !important;
+}
+
+.phone_inp {
+  font-size: 16px;
+}
+
+.login_password {
+  margin-top: 15px;
+}
+
+.password_inp {
+  font-size: 16px;
+}
+
+.login_password_eye {
+  font-size: 16px;
+}
+
+.text-danger.small {
+  margin-left: 0;
+  width: 100%;
+}
+
+.login_btn {
+  margin-top: 5px;
+  padding: 10px 81px;
+  font-size: 16px;
+}
+
+.recovery {
+  margin-top: 10px;
+  margin-bottom: 25px !important;
+  font-size: 14px;
+}
+
+.new_user {
+  margin-bottom: 5px !important;
+  font-size: 14px;
+}
+
+.signup {
+  font-size: 18px;
+}
+}
+
+@media (max-width: 767.9px) {
+  .login_container {
+    padding-top: 70px !important;
+  }
+
+  .form_col {
+    padding-left: 20px !important;
+  }
+
+  .form_div {
+    width: 80%;
+    padding: 30px 30px 15px 30px !important;
+    border-radius: 10px;
+  }
+
+  .login_title {
+    font-size: 20px;
+    margin-bottom: 20px !important;
+  }
+
+  .login_phone {
+    margin-top: 35px;
+    margin-bottom: 0 !important;
+  }
+
+  .phone_inp {
+    font-size: 16px;
+  }
+
+  .login_password {
+    margin-top: 35px !important;
+  }
+
+  .password_inp {
+    font-size: 16px;
+  }
+
+  .text-danger.small {
+    font-size: 6px;
+    margin-top: 0;
+    width: 80%;
+    margin-left: 0;
+  }
+
+  .login_btn {
+    margin-left: 28px;
+    padding: 10px 20px !important;
+    font-size: 16px;
+    width: 80% !important;
+    margin-top: 30px !important;
+  }
+
+  .recovery {
+    margin-top: 30px;
+    margin-bottom: 50px !important;
+    font-size: 16px;
+  }
+
+  .new_user {
+    margin-bottom: 15px !important;
+    font-size: 16px;
+  }
+
+  .signup {
+    font-size: 18px !important;
+  }
+
+  .login_img {
+    display: none;
+  }
+}

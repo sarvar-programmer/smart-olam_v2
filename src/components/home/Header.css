@@ -1,0 +1,147 @@
+@font-face {
+  font-family: JejuGothic;
+  src: url("../../assets/fonts/jejugothic-regular.woff");
+}
+
+.header {
+  font-family: JejuGothic !important;
+  padding-bottom: 8px !important;
+}
+
+.logo {
+  width: 84px !important;
+  border: 2px solid #1191ed;
+  margin-left: 15px;
+}
+
+.brand_name {
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0;
+  margin-top: 10px;
+  margin-left: 1.5em;
+}
+
+.courses {
+  font-weight: 400;
+  font-size: 33px;
+  line-height: 100%;
+  letter-spacing: 0;
+  margin-top: 10px !important;
+  margin-left: 47px;
+}
+
+.chevron {
+  margin-left: 9px;
+  font-size: 1em;
+  margin-top: 1.5px;
+}
+
+.dropdown-toggle::after {
+  display: none !important;
+}
+
+.collapse_card {
+  position: fixed;
+  top: 117px !important;
+  left: 0;
+  right: 0;
+  background: white;
+  z-index: 1050;
+  overflow-y: auto;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.collapse_card.open {
+  max-height: 1000px;
+  opacity: 1;
+}
+
+.access_header {
+  font-size: 30px;
+  transition: font-size 0.3s;
+}
+
+.circle_right {
+  font-size: 40px;
+}
+
+@media (min-width: 768px) and (max-width: 991.9px) {
+  .logo {
+    width: 54px !important;
+    border: 2px solid #1191ed;
+    margin-top: 0;
+    margin-left: -20px !important;
+  }
+
+  .brand_name {
+    font-size: 30px;
+    margin-top: 0;
+    margin-left: 5px !important;
+  }
+
+  .courses {
+    font-size: 24px !important;
+    margin-left: 0 !important;
+    margin-top: -10px !important;
+    justify-content: center;
+  }
+  .chevron {
+    margin-bottom: 6px !important;
+  }
+
+  .collapse_card {
+    margin-top: 150px !important;
+  }
+
+  .access_header {
+    font-size: 26px !important;
+  }
+
+  .circle_right {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 767.9px) {
+  .logo {
+    width: 44px !important;
+    border-width: 2px;
+    margin-top: 0px;
+    margin-left: -10px;
+  }
+
+  .brand_name {
+    font-size: 25px !important;
+    margin-top: 2px !important;
+    margin-left: 3px !important;
+  }
+
+  .courses {
+    font-size: 14px !important;
+    margin-left: 0 !important;
+    margin-bottom: -15px !important;
+    margin-top: 0px !important;
+    justify-content: center;
+  }
+  .chevron {
+    margin-bottom: 3px !important;
+  }
+
+  .collapse_card {
+    margin-top: 50px !important;
+  }
+
+  .access_header {
+    font-size: 16px;
+  }
+  
+  .circle_right {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,141 @@
+body{
+    user-select: none !important;
+}
+
+/* LESSON BORDER */
+.border_custom{
+    border-top: 1px solid black;
+    padding: 8px 0px;
+    display: flex;
+    align-items: center;
+}
+
+.border_custom p{
+    margin-bottom: 0px !important;
+    font-size: 25px;
+}
+
+/* Last element border */
+.child_bottom:last-child{
+    border-bottom: 1px solid black;
+}
+
+/* BADGE */
+.badge_custom{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    padding: 0;
+}
+
+.payme-box {
+  width: 25%;
+}
+
+/* Button default: wide screens = 25% */
+.purchase-btn {
+  width: 25%;
+}
+
+/* POINTER */
+.cursor-pointer{
+    cursor: pointer !important;
+}
+
+/* ========================= */
+/*      RESPONSIVE FIXES     */
+/* ========================= */
+
+
+@media (min-width: 0) and (max-width: 475.9px) {
+    .border_custom p{
+        font-size: 18px; /* Kichik ekranlarda matn kattasi kichrayadi */
+    }
+
+    .badge_custom{
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+
+    .module-tabs-scroll h4 {
+        font-size: 18px;
+    }
+
+    .bg_span {
+        font-size: 14px;
+        word-break: break-word;
+    }
+
+    .border_custom {
+        padding: 5px 0;
+    }
+    .payme-box {
+    width: 100% !important;
+  }
+  .purchase-btn {
+    width: 100% !important;
+  }
+  .module_title{
+    font-size: 18px !important;
+  }
+}
+
+/* Tablet (476–786px) */
+@media (min-width: 476px) and (max-width: 786.9px) {
+    .border_custom p{
+        font-size: 20px;
+    }
+
+    .badge_custom{
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+    .module-tabs-scroll h4 {
+        font-size: 20px;
+    }
+
+    .payme-box {
+    width: 100% !important;
+  }
+  .purchase-btn {
+    width: 100% !important;
+  }
+}
+
+/* Medium devices (768–992px) */
+@media (min-width: 787px) and (max-width: 992px) {
+    .border_custom p {
+        font-size: 22px;
+    }
+
+     .payme-box {
+    width: 50% !important;
+  }
+  .purchase-btn {
+    width: 50% !important;
+  }
+
+}
+
+/* Medium devices (768–992px) */
+@media (min-width: 992.1px) and (max-width: 1280px) {
+    .border_custom p {
+        font-size: 22px;
+    }
+
+     .payme-box {
+    width: 30% !important;
+  }
+  .purchase-btn {
+    width: 30% !important;
+  }
+
+}
+
